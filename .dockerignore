@@ -1,0 +1,6 @@
+/target
+/tmp_downloads
+/.git
+/.gitignore
+Dockerfile
+docker-compose.yml
