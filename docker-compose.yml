@@ -5,7 +5,7 @@ services:
       dockerfile: Dockerfile
     container_name: rust_file_proxy
     ports:
-      - "3000:3000"
+      - "13001:3000"
     environment:
       PORT: 3000
       BASE_URL: https://203.113.174.119:30908
